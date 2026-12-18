@@ -80,9 +80,11 @@ a:hover { color: var(--teal); }
   z-index: 2;
   top: 10px;
   left: 24px;
+  right: 24px;
   margin: 0;
   color: #fff;
   font-size: 12px;
+  line-height: 1.4;
 }
 .site-header.overlay {
   position: absolute;
@@ -355,7 +357,7 @@ details p { padding: 0 4px 12px; margin: 0; }
   .hero { min-height: 520px; }
   .hero-copy { padding: 48px 20px 88px; }
   .hero-label { left: 16px; right: 16px; }
-  .site-header.overlay { top: 32px; padding-left: 14px; padding-right: 14px; }
+  .site-header.overlay { top: 46px; padding-left: 14px; padding-right: 14px; }
   body { padding-bottom: 76px; }
   .hero h1 { font-size: 28px; }
   h2.sec { font-size: 22px; }
