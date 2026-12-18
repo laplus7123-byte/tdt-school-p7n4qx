@@ -368,7 +368,7 @@ details p { padding: 0 4px 12px; margin: 0; }
 }
 .promise div { background: var(--paper); padding: 18px 18px 16px; }
 .promise b { display: block; font-size: 18px; margin-bottom: 4px; }
-.promise span { color: var(--muted); font-size: 14px; }
+.promise span { color: var(--muted); font-size: 14px; word-break: keep-all; }
 
 .courses {
   display: grid;
@@ -406,7 +406,8 @@ details p { padding: 0 4px 12px; margin: 0; }
   font-size: 15px;
   padding: 8px 12px;
 }
-.course p { margin: 0 0 10px; }
+.course p { margin: 0 0 10px; word-break: keep-all; }
+.points p { word-break: keep-all; }
 .course-link {
   display: inline-block;
   font-weight: 700;
