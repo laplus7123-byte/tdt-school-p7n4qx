@@ -18,7 +18,7 @@ body {
   font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
   font-size: 16px;
   line-height: 1.8;
-  word-break: keep-all;
+  word-break: normal;
   overflow-wrap: break-word;
   line-break: strict;
 }
@@ -139,6 +139,10 @@ a:hover { color: var(--teal); }
 }
 .crumb a { text-decoration: none; }
 
+h1, h2, h3, .hero-copy p, .lead {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
 h1.page-title {
   margin: 0 0 18px;
   font-size: 22px;
@@ -183,6 +187,12 @@ p { margin: 0 0 12px; }
   grid-template-columns: 1.15fr 0.85fr;
   gap: 32px;
   align-items: start;
+}
+.reasons, .pillars, .campuses, .coaches, .features, .split, .preview-grid {
+  min-width: 0;
+}
+.reasons > *, .pillars > *, .campuses > *, .coaches > *, .features > *, .split > *, .preview-grid > * {
+  min-width: 0;
 }
 .reasons, .pillars, .campuses, .coaches, .features {
   display: grid;
