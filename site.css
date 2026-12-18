@@ -70,10 +70,26 @@ a:hover { color: var(--teal); }
 
 .hero {
   position: relative;
-  min-height: 560px;
+  min-height: 620px;
   color: #fff;
   display: flex;
   align-items: flex-end;
+}
+.hero-label {
+  position: absolute;
+  z-index: 2;
+  top: 10px;
+  left: 24px;
+  margin: 0;
+  color: #fff;
+  font-size: 12px;
+}
+.site-header.overlay {
+  position: absolute;
+  top: 28px;
+  left: 0;
+  right: 0;
+  background: transparent;
 }
 .hero img {
   position: absolute;
@@ -331,8 +347,11 @@ details p { padding: 0 4px 12px; margin: 0; }
 .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 24px; }
 
 @media (max-width: 860px) {
-  .hero { min-height: 460px; }
-  .hero-copy { padding: 48px 20px 40px; }
+  .hero { min-height: 520px; }
+  .hero-copy { padding: 48px 20px 88px; }
+  .hero-label { left: 16px; right: 16px; }
+  .site-header.overlay { top: 32px; padding-left: 14px; padding-right: 14px; }
+  body { padding-bottom: 76px; }
   .hero h1 { font-size: 28px; }
   h2.sec { font-size: 22px; }
   .title-bar h2 { font-size: 20px; }
@@ -354,6 +373,7 @@ details p { padding: 0 4px 12px; margin: 0; }
     color: var(--muted);
     font-size: 12px;
   }
-  .sp-cta { display: block; }
+  .sp-cta { display: none; }
+  body.scrolled .sp-cta { display: block; }
   .map { height: 220px; }
 }
